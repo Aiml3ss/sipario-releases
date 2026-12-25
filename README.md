@@ -191,13 +191,13 @@ connected display.
 |---|---|---|---|
 | macOS desktop | [Download the DMG](https://sipario.tv/download/mac) | 0.59.0 | [macos-v0.59.0](https://github.com/Aiml3ss/sipario-releases/releases/tag/macos-v0.59.0) |
 | Windows desktop **(alpha)** | [Download the MSI](https://sipario.tv/download/windows) | 0.3.1 | [windows-v0.3.1](https://github.com/Aiml3ss/sipario-releases/releases/tag/windows-v0.3.1) |
-| Android TV | [Download the APK](https://sipario.tv/download/tv) | 2.7.1 | [android-tv-v2.7.1](https://github.com/Aiml3ss/sipario-releases/releases/tag/android-tv-v2.7.1) |
+| Android TV | [Download the APK](https://sipario.tv/download/tv) | 2.7.2 | [android-tv-v2.7.2](https://github.com/Aiml3ss/sipario-releases/releases/tag/android-tv-v2.7.2) |
 <!-- versions:table:end -->
 
 Android TV users can also open Downloader and enter code **5358756**.
 
 <!-- versions:apk-note:begin -->
-The current APK is version `2.7.1`.
+The current APK is version `2.7.2`.
 <!-- versions:apk-note:end -->
 
 [Latest release notes](https://github.com/Aiml3ss/sipario-releases/releases/latest)
@@ -232,8 +232,8 @@ sha256 f46483172c3485b453c19c572056ab9889d584aeb803c77f3cf925028ac879ab
 Sipario-windows.msi (windows-v0.3.1)
 sha256 7b46da88bd3ba22982b4c956223ac170afe38b6a68e9fd27f21b1ec60e81a798
 
-Sipario-TV.apk (android-tv-v2.7.1)
-sha256 cd9ceb972e5aea4d30d92343cdb29a60bdce2d7905a88f207852eaf0eff6fcc7
+Sipario-TV.apk (android-tv-v2.7.2)
+sha256 64fccdb3478a33a4b2cfb2e3b3828932ceb7b0101b6b25ba905456f291e3b4e8
 ```
 <!-- versions:checksums:end -->
 
